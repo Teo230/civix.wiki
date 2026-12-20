@@ -18,19 +18,7 @@ Le versioni indicano l’ordine previsto. Le milestone non hanno ancora date di 
 ### Fondamenta
 
 | Versione | Milestone | Risultato atteso |
-| ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- | ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- | ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- |
+| --- | --- | --- |
 | 0.2.0 | Architettura e database | Avviare Civix con PostgreSQL, preparare lo schema e configurare l’associazione. |
 | 0.3.0 | Accessi e permessi | Invitare i volontari e verificare che ogni ruolo acceda ai soli dati autorizzati. |
 | 0.4.0 | Associazione e anagrafica | Importare i volontari, gestire le sedi e approvare le modifiche ai profili. |
@@ -39,19 +27,7 @@ Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispond
 ### Operatività
 
 | Versione | Milestone | Risultato atteso |
-| ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- | ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- | ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- |
+| --- | --- | --- |
 | 0.6.0 | Attività e calendario | Pianificare turni e ricorrenze, raccogliere disponibilità e confermare i partecipanti. |
 | 0.7.0 | Squadre e presenze | Registrare gli accreditamenti regionali e rendicontare le ore effettive. |
 | 0.8.0 | Formazione e operatività | Gestire corsi e sessioni, indicare i requisiti mancanti e anticiparne la scadenza. |
@@ -61,19 +37,7 @@ Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispond
 ### Logistica
 
 | Versione | Milestone | Risultato atteso |
-| ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- | ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- | ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- |
+| --- | --- | --- |
 | 1.1.0 | Magazzino e inventario | Tracciare beni, consumabili, prenotazioni e rettifiche di inventario. |
 | 1.2.0 | DPI e dotazioni personali | Seguire richieste, consegne, sostituzioni e restituzioni per volontario. |
 | 1.3.0 | Mezzi e manutenzioni | Collegare prenotazioni e registri di marcia alle attività e pianificare le manutenzioni. |
@@ -81,19 +45,7 @@ Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispond
 ### Comunicazioni e report
 
 | Versione | Milestone | Risultato atteso |
-| ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- | ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- | ## Requisiti di distribuzione
-
-Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
-
---- |
+| --- | --- | --- |
 | 1.4.0 | Bacheca e comunicazioni | Programmare comunicazioni mirate e verificare le prese visione. |
 | 1.5.0 | Meteo e allerte | Mostrare previsioni locali e allerte ufficiali con fonte e validità. |
 | 1.6.0 | Connettori di comunicazione | Configurare i canali esterni e approvare le proposte di pubblicazione. |
