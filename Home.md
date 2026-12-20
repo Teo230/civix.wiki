@@ -1,5 +1,7 @@
 ## Civix · Specifica di prodotto
 
+[Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance)
+
 Questi 22 capitoli descrivono il comportamento previsto. La [demo](https://civix-demo.teo230-homelab.dev/) mostra l’anteprima. Per installarla consulta il [README](https://github.com/Teo230/civix#readme).
 
 [Roadmap](https://github.com/Teo230/civix/blob/main/ROADMAP.md) · [Milestone](https://github.com/Teo230/civix/milestones) · [Progetto](https://github.com/Teo230/civix/projects) · [Issue](https://github.com/Teo230/civix/issues)

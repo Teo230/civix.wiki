@@ -10,6 +10,10 @@ Supportare Linux AMD64 e ARM64. Documentare LAN, reverse proxy, Cloudflare Tunne
 
 Eseguire prove unitarie, di integrazione, end-to-end e delle migrazioni. Controllare i flussi mobile su connessioni instabili e verificare il recupero del servizio. Le istruzioni per la demo corrente sono nel README.
 
+## Requisiti di distribuzione
+
+Per ogni immagine ufficiale verificare la disponibilità dei sorgenti corrispondenti, la licenza AGPL-3.0-only, gli avvisi dei componenti di terzi e i metadati OCI. La procedura è descritta in [Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance).
+
 ---
 
 [Indice](https://github.com/Teo230/civix/wiki) · [20. Interfaccia e accessibilità](https://github.com/Teo230/civix/wiki/20-Interfaccia-e-accessibilita) · [22. Strategia di rilascio](https://github.com/Teo230/civix/wiki/22-Strategia-di-rilascio)

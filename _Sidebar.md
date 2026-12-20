@@ -1,5 +1,7 @@
 [Indice di Civix](https://github.com/Teo230/civix/wiki)
 
+[Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance)
+
 - [1. Visione del prodotto](https://github.com/Teo230/civix/wiki/01-Visione-del-prodotto)
 - [2. Utenti e autorizzazioni](https://github.com/Teo230/civix/wiki/02-Utenti-e-autorizzazioni)
 - [3. Struttura associativa](https://github.com/Teo230/civix/wiki/03-Struttura-associativa)
