@@ -1,7 +1,7 @@
 [Indice di Civix](https://github.com/Teo230/civix/wiki)
 
 - [Demo su invito Cloudflare](https://github.com/Teo230/civix/wiki#accesso-alla-demo)
-- [Civix 0.2.0 in sviluppo](https://github.com/Teo230/civix/wiki/Civix-0.2.0)
+- [Civix 0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.2.0)
 - [Installazione e debug](https://github.com/Teo230/civix/wiki/21-Architettura-e-installazione)
 - [Licenza e distribuzione](https://github.com/Teo230/civix/wiki/Licenza-e-governance)
 

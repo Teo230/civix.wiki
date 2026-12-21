@@ -1,6 +1,6 @@
 ## Stato della 0.2.0
 
-La [0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.2.0) è sul branch di sviluppo. Le prove automatiche verificano i progetti .NET, la formattazione, Docker Compose su Linux AMD64 e ARM64 e il servizio Windows x64. La pubblicazione è separata dai test. Per vedere quali versioni sono già disponibili consulta le [release](https://github.com/Teo230/civix/releases).
+La [0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.2.0) è [pubblicata su GitHub](https://github.com/Teo230/civix/releases/tag/0.2.0). Le prove automatiche verificano i progetti .NET, la formattazione, Docker Compose su Linux AMD64 e ARM64 e il servizio Windows x64. La pubblicazione è separata dai test. Per vedere quali versioni sono già disponibili consulta le [release](https://github.com/Teo230/civix/releases).
 
 ## Strategia prevista per le versioni stabili
 

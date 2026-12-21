@@ -2,7 +2,7 @@
 
 Civix è un gestionale self-hosted per le associazioni di volontariato di Protezione Civile. Ogni installazione gestisce una sola associazione.
 
-**[Civix 0.2.0 in sviluppo](https://github.com/Teo230/civix/wiki/Civix-0.2.0)** · [Installazione e debug](https://github.com/Teo230/civix/wiki/21-Architettura-e-installazione) · [Esportazione e ripristino](https://github.com/Teo230/civix/wiki/19-Backup-e-aggiornamenti)
+**[Civix 0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.2.0)** · [Installazione e debug](https://github.com/Teo230/civix/wiki/21-Architettura-e-installazione) · [Esportazione e ripristino](https://github.com/Teo230/civix/wiki/19-Backup-e-aggiornamenti)
 
 ## Accesso alla demo
 
