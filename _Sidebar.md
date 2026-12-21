@@ -1,6 +1,11 @@
 [Indice di Civix](https://github.com/Teo230/civix/wiki)
 
-[Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance)
+- [Demo su invito Cloudflare](https://github.com/Teo230/civix/wiki#accesso-alla-demo)
+- [Civix 0.2.0 in sviluppo](https://github.com/Teo230/civix/wiki/Civix-0.2.0)
+- [Installazione e debug](https://github.com/Teo230/civix/wiki/21-Architettura-e-installazione)
+- [Licenza e distribuzione](https://github.com/Teo230/civix/wiki/Licenza-e-governance)
+
+**Specifica di prodotto**
 
 - [1. Visione del prodotto](https://github.com/Teo230/civix/wiki/01-Visione-del-prodotto)
 - [2. Utenti e autorizzazioni](https://github.com/Teo230/civix/wiki/02-Utenti-e-autorizzazioni)

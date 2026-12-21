@@ -1,8 +1,14 @@
-## Pubblicare versioni stabili su richiesta
+## Stato della 0.2.0
+
+La [0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.2.0) è sul branch di sviluppo. Le prove automatiche verificano i progetti .NET, la formattazione, Docker Compose su Linux AMD64 e ARM64 e il servizio Windows x64. La pubblicazione è separata dai test. Per vedere quali versioni sono già disponibili consulta le [release](https://github.com/Teo230/civix/releases).
+
+## Strategia prevista per le versioni stabili
 
 Usare main e branch temporanei. Codice, commenti e commit in inglese. Issue e Wiki in italiano. Passare dal rilascio automatico della demo a un workflow manuale con incremento patch, minor o major. La pipeline di verifica rimane distinta dalla pubblicazione.
 
-## Convalidare l’MVP e la demo pubblica
+## Convalidare l’MVP e la demo su invito
+
+La [demo online è accessibile solo su invito Cloudflare](https://github.com/Teo230/civix/wiki#accesso-alla-demo). La pubblicazione del codice e dei pacchetti di installazione non conferisce accesso alla demo.
 
 La 1.0.0 copre installazione, accessi, anagrafica, attività, squadre, presenze, formazione, statistiche essenziali, protezione dei dati e ripristino. Distribuire la versione stabile in una demo separata con scenario fittizio ripristinabile, account dimostrativi e senza comunicazioni esterne reali.
 
@@ -10,16 +16,13 @@ La 1.0.0 copre installazione, accessi, anagrafica, attività, squadre, presenze,
 
 Un progetto con Roadmap, Board e Backlog. Le milestone rappresentano versioni, le Epic raggruppano sotto-issue con criteri di accettazione. P0 bloccante, P1 essenziale, P2 importante e P3 miglioramento. Le evoluzioni prive di versione restano nel backlog.
 
-
-
 Le versioni indicano l’ordine previsto. Le milestone non hanno ancora date di consegna.
-
 
 ### Fondamenta
 
 | Versione | Milestone | Risultato atteso |
 | --- | --- | --- |
-| 0.2.0 | Architettura e database | Avviare Civix con PostgreSQL, preparare lo schema e configurare l’associazione. |
+| [0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.2.0) | Architettura e database | Avviare Civix con PostgreSQL, configurare l’associazione, verificare i servizi e ripristinare la configurazione da amministratore. |
 | 0.3.0 | Accessi e permessi | Invitare i volontari e verificare che ogni ruolo acceda ai soli dati autorizzati. |
 | 0.4.0 | Associazione e anagrafica | Importare i volontari, gestire le sedi e approvare le modifiche ai profili. |
 | 0.5.0 | Documenti e scadenze | Registrare gli estremi dei documenti, le qualifiche e gli avvisi di scadenza. |
@@ -64,7 +67,6 @@ Le versioni indicano l’ordine previsto. Le milestone non hanno ancora date di 
 - **Comunicazioni** — Chat, Web Push, automazioni avanzate, registro degli invii, webhook e API esterne.
 - **Interfaccia** — Uso offline, viste salvate, operazioni massive, verifiche WCAG 2.2 AA, guida integrata e relazione annuale personalizzabile.
 - **Amministrazione** — Autenticazione a due fattori, cestino, cifratura di allegati e backup, destinazioni cloud e ripristino selettivo.
-
 
 ## Requisiti di distribuzione
 

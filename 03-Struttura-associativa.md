@@ -1,4 +1,10 @@
-## Configurare sedi e identità associativa
+## Identità associativa nella 0.2.0
+
+Dopo l’accesso apri **Associazione → Identità visiva**. Modifica denominazione, intestazione e colore principale, poi scegli **Salva modifiche**. Logo e favicon sono immagini pubbliche in formato PNG, massimo 1 MiB ciascuna. Lascia vuoti i campi dei file per conservare le immagini attuali.
+
+Civix memorizza i dati associativi e i ruoli in PostgreSQL. Per trasferirli insieme alle immagini consulta [Esportazione e ripristino](https://github.com/Teo230/civix/wiki/19-Backup-e-aggiornamenti).
+
+## Evoluzione prevista per sedi e identità associativa
 
 Gestire più sedi di tipo personalizzabile, dati legali, recapiti, iscrizioni, rappresentante, logo, colori, favicon, intestazioni e campi personalizzati. Una sede può ospitare più depositi.
 

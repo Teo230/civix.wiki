@@ -1,11 +1,22 @@
-## Civix · Specifica di prodotto
+## Civix · Guida e specifica di prodotto
 
-[Licenza, governance e distribuzione Docker](https://github.com/Teo230/civix/wiki/Licenza-e-governance)
+Civix è un gestionale self-hosted per le associazioni di volontariato di Protezione Civile. Ogni installazione gestisce una sola associazione.
 
-Questi 22 capitoli descrivono il comportamento previsto. La [demo](https://civix-demo.teo230-homelab.dev/) mostra l’anteprima. Per installarla consulta il [README](https://github.com/Teo230/civix#readme).
+**[Civix 0.2.0 in sviluppo](https://github.com/Teo230/civix/wiki/Civix-0.2.0)** · [Installazione e debug](https://github.com/Teo230/civix/wiki/21-Architettura-e-installazione) · [Esportazione e ripristino](https://github.com/Teo230/civix/wiki/19-Backup-e-aggiornamenti)
 
-[Roadmap](https://github.com/Teo230/civix/blob/main/ROADMAP.md) · [Milestone](https://github.com/Teo230/civix/milestones) · [Progetto](https://github.com/Teo230/civix/projects) · [Issue](https://github.com/Teo230/civix/issues)
+## Accesso alla demo
 
+La [demo online di Civix](https://civix-demo.teo230-homelab.dev/) è accessibile **solo su invito Cloudflare**. Usa esclusivamente dati fittizi.
+
+- **Hai ricevuto l’invito?** Segui le istruzioni dell’invito, apri la demo e completa la verifica di Cloudflare con l’account autorizzato. Se Civix richiede anche il login, usa le credenziali dimostrative indicate dal gestore.
+- **Non hai un invito o l’accesso è negato?** Contatta chi gestisce la demo per richiedere l’abilitazione o verificare quale account usare.
+- **Vuoi provare la 0.2.0 in autonomia?** Puoi [installarla in locale](https://github.com/Teo230/civix/wiki/21-Architettura-e-installazione) senza invito. Il codice di primo avvio viene generato dalla tua installazione e serve a creare il primo amministratore.
+
+## Specifica di prodotto
+
+I 22 capitoli descrivono anche funzionalità pianificate. Per sapere cosa puoi già provare consulta le [novità della 0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.2.0).
+
+[Roadmap](https://github.com/Teo230/civix/blob/main/ROADMAP.md) · [Milestone](https://github.com/Teo230/civix/milestones) · [Progetto](https://github.com/Teo230/civix/projects) · [Issue](https://github.com/Teo230/civix/issues) · [Licenza e distribuzione](https://github.com/Teo230/civix/wiki/Licenza-e-governance)
 
 ### Associazione e persone
 

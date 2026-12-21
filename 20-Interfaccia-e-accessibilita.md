@@ -1,8 +1,10 @@
-## Progettare navigazione e uso mobile
+## Navigazione e uso mobile nella 0.2.0
 
-Personalizzare Tabler con logo, denominazione, colori, favicon e intestazioni. Temi chiaro, scuro e automatico. Sidebar comprimibile per categoria e permessi. Su smartphone prevedere navigazione inferiore e azioni rapide. PWA installabile con connessione obbligatoria.
+Puoi scegliere il tema chiaro, scuro o automatico e comprimere la barra laterale. Su smartphone trovi la navigazione in basso e le azioni rapide. L’amministratore modifica logo, intestazione e colori in [Associazione](https://github.com/Teo230/civix/wiki/03-Struttura-associativa).
 
-## Uniformare moduli ed elenchi
+La PWA è installabile dal browser. Per usarla da un altro dispositivo apri il sito tramite HTTPS. Se la connessione si interrompe, l’app mostra un avviso e richiede di riconnettersi.
+
+## Sviluppi previsti per moduli ed elenchi
 
 Ricerca locale per modulo, ordinamento, paginazione, filtri avanzati e colonne personalizzabili. Scegliere pagine, pannelli, modali o wizard secondo la complessità. Verificare tastiera, contrasto, etichette ed errori comprensibili. Italiano predisposto per traduzioni. Documentare su GitHub. Guida integrata, viste salvate, operazioni massive e verifiche WCAG 2.2 AA sono successive.
 
