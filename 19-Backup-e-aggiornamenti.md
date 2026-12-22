@@ -1,18 +1,20 @@
-## Esportare e ripristinare la configurazione nella 0.2.0
+## Esportare e ripristinare la configurazione nella 0.3.0
 
-Il ripristino è disponibile **dopo il primo accesso**, nella pagina **Associazione** riservata all’amministratore. Su una nuova istanza completa prima il [wizard](https://github.com/Teo230/civix/wiki/02-Utenti-e-autorizzazioni).
+Il ripristino è disponibile **dopo il primo accesso**, nella pagina **Archivio configurazione** riservata all’amministratore. Su una nuova istanza completa prima il [primo avvio](https://github.com/Teo230/civix/wiki/02-Utenti-e-autorizzazioni).
 
-1. Sull’istanza di origine scegli **Associazione → Esporta configurazione**. Conserva il file JSON in un luogo protetto.
+1. Sull’istanza di origine scegli **Archivio configurazione → Esporta configurazione**. Conserva il file JSON in un luogo protetto.
 2. Sull’istanza di destinazione esporta anche la configurazione attuale, così puoi recuperarla se necessario.
-3. Nella sezione **Configurazione**, seleziona il JSON Civix (massimo 3 MiB), conferma la sostituzione e scegli **Ripristina configurazione**.
-4. Verifica identità e ruoli in **Associazione** e la pianificazione in **Diagnostica**. Accedi con le stesse credenziali dell’istanza di destinazione.
+3. Nella sezione **Ripristina**, seleziona il JSON Civix (massimo 3 MiB), conferma la sostituzione e scegli **Ripristina configurazione**.
+4. Verifica **Identità visiva**, **Ruoli e permessi** e la pianificazione in **Diagnostica**. Accedi con le stesse credenziali dell’istanza di destinazione.
 
 | Il ripristino sostituisce | Restano invariati sulla destinazione |
 | --- | --- |
-| Denominazione, intestazione, colore, logo e favicon | Account e password |
-| Elenco dei ruoli e pianificazione dei controlli | Connessione al database, configurazione del server e chiavi |
+| Denominazione, intestazione, colore, logo e favicon | Schede, account, password, criteri di accesso e provider |
+| Nomi dei ruoli e pianificazione dei controlli | Permessi dei ruoli mantenuti, connessione al database, configurazione del server e chiavi |
 
 Civix rifiuta gli archivi incompatibili e le modifiche che eliminerebbero un ruolo assegnato. Il JSON copre la configurazione associativa. Per il recupero completo conserva copie coerenti di database, allegati, configurazione e chiavi a servizi fermi.
+
+Per installare la 0.3.0 su una precedente installazione segui la [procedura di aggiornamento dalla 0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.3.0#aggiornare-dalla-020).
 
 ## Obiettivi per il backup completo
 

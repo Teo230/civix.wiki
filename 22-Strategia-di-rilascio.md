@@ -1,6 +1,6 @@
-## Stato della 0.2.0
+## Stato della 0.3.0
 
-La [0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.2.0) è [pubblicata su GitHub](https://github.com/Teo230/civix/releases/tag/0.2.0). Le prove automatiche verificano i progetti .NET, la formattazione, Docker Compose su Linux AMD64 e ARM64 e il servizio Windows x64. La pubblicazione è separata dai test. Per vedere quali versioni sono già disponibili consulta le [release](https://github.com/Teo230/civix/releases).
+La [0.3.0](https://github.com/Teo230/civix/wiki/Civix-0.3.0) è [pubblicata su GitHub](https://github.com/Teo230/civix/releases/tag/0.3.0). Le PR [#79](https://github.com/Teo230/civix/pull/79) e [#80](https://github.com/Teo230/civix/pull/80) hanno introdotto gli accessi dei volontari e la verifica del pacchetto Windows per singolo tentativo di rilascio. Il [workflow su main](https://github.com/Teo230/civix/actions/runs/51167144264) esegue le prove .NET, Docker e Windows prima di pubblicare. Il download dello ZIP usa l’identificativo dell’archivio prodotto e verifica lo SHA-256 del pacchetto testato.
 
 ## Strategia prevista per le versioni stabili
 
@@ -23,7 +23,7 @@ Le versioni indicano l’ordine previsto. Le milestone non hanno ancora date di 
 | Versione | Milestone | Risultato atteso |
 | --- | --- | --- |
 | [0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.2.0) | Architettura e database | Avviare Civix con PostgreSQL, configurare l’associazione, verificare i servizi e ripristinare la configurazione da amministratore. |
-| 0.3.0 | Accessi e permessi | Invitare i volontari e verificare che ogni ruolo acceda ai soli dati autorizzati. |
+| [0.3.0](https://github.com/Teo230/civix/wiki/Civix-0.3.0) | Accessi e permessi | Invitare i volontari e verificare che ogni ruolo acceda ai soli dati autorizzati. |
 | 0.4.0 | Associazione e anagrafica | Importare i volontari, gestire le sedi e approvare le modifiche ai profili. |
 | 0.5.0 | Documenti e scadenze | Registrare gli estremi dei documenti, le qualifiche e gli avvisi di scadenza. |
 

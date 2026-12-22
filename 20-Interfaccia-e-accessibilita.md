@@ -1,6 +1,10 @@
-## Navigazione e uso mobile nella 0.2.0
+## Navigazione e uso mobile nella 0.3.0
 
-Puoi scegliere il tema chiaro, scuro o automatico e comprimere la barra laterale. Su smartphone trovi la navigazione in basso e le azioni rapide. L’amministratore modifica logo, intestazione e colori in [Associazione](https://github.com/Teo230/civix/wiki/03-Struttura-associativa).
+La Home offre collegamenti rapidi. Puoi raggiungere Moduli e Rubrica dalla barra laterale o dalla barra inferiore su smartphone. Il pulsante utente in alto apre **Il mio profilo**. Puoi scegliere il tema chiaro, scuro o automatico.
+
+Per cambiare il nome sulla barra, apri **Il mio profilo**, modifica **Nome visualizzato** e scegli **Salva profilo**. Il nome nella scheda del volontario resta invariato. Se hai il permesso di modifica, puoi anche aggiornare **Telefono in rubrica**. Con **Scarica i miei dati (JSON)** ottieni i dati del tuo account.
+
+Gli amministratori trovano **Identità visiva**, **Volontari e accessi** e **Ruoli e permessi** nella sezione Associazione. La sezione Sistema contiene **Autenticazione**, **Archivio configurazione** e **Diagnostica**. Su smartphone apri **Menu** per le stesse funzioni.
 
 La PWA è installabile dal browser. Per usarla da un altro dispositivo apri il sito tramite HTTPS. Se la connessione si interrompe, l’app mostra un avviso e richiede di riconnettersi.
 

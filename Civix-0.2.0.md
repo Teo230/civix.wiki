@@ -24,7 +24,7 @@ La 0.2.0 introduce un’installazione persistente con PostgreSQL, un primo accou
 
 La [solution](https://github.com/Teo230/civix/blob/0.2.0/Civix.slnx) separa dominio, casi d’uso, infrastruttura, migrazioni PostgreSQL, host Blazor e componenti Razor. I [controlli automatici della release](https://github.com/Teo230/civix/actions/runs/50883297743) hanno superato le prove .NET, la verifica di formattazione, gli scenari Docker sulle due architetture e l’installazione del servizio Windows.
 
-La [strategia di rilascio](https://github.com/Teo230/civix/wiki/22-Strategia-di-rilascio) distingue queste funzioni dagli sviluppi previsti, tra cui inviti ai volontari, permessi granulari, anagrafica e backup completo.
+La [0.3.0](https://github.com/Teo230/civix/wiki/Civix-0.3.0) aggiunge inviti ai volontari e permessi sui recapiti. Consulta la [procedura di aggiornamento](https://github.com/Teo230/civix/wiki/Civix-0.3.0#aggiornare-dalla-020) per mantenere account, password e ruoli.
 
 ---
 

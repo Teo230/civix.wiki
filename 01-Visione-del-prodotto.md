@@ -1,6 +1,6 @@
 ## Distribuzione e destinatari
 
-Ogni installazione self-hosted serve una sola associazione di Protezione Civile. Nella [0.2.0](https://github.com/Teo230/civix/wiki/Civix-0.2.0) accede il primo amministratore. Il modello previsto per le versioni successive consentirà ai volontari abilitati di accedere in base ai propri permessi. L’associazione può lavorare anche senza connettori esterni.
+Ogni installazione self-hosted serve una sola associazione di Protezione Civile. Dalla [0.3.0](https://github.com/Teo230/civix/wiki/Civix-0.3.0) anche i volontari invitati possono accedere, con permessi assegnati dall’amministratore. L’associazione può lavorare anche senza connettori esterni.
 
 ## L’attività come unità di lavoro
 

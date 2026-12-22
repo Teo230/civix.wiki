@@ -1,8 +1,10 @@
-## Identità associativa nella 0.2.0
+## Identità associativa nella 0.3.0
 
 Dopo l’accesso apri **Associazione → Identità visiva**. Modifica denominazione, intestazione e colore principale, poi scegli **Salva modifiche**. Logo e favicon sono immagini pubbliche in formato PNG, massimo 1 MiB ciascuna. Lascia vuoti i campi dei file per conservare le immagini attuali.
 
-Civix memorizza i dati associativi e i ruoli in PostgreSQL. Per trasferirli insieme alle immagini consulta [Esportazione e ripristino](https://github.com/Teo230/civix/wiki/19-Backup-e-aggiornamenti).
+Civix memorizza i dati associativi e i ruoli in PostgreSQL. Per trasferire l’identità visiva e i nomi dei ruoli consulta [Esportazione e ripristino](https://github.com/Teo230/civix/wiki/19-Backup-e-aggiornamenti). Configura le autorizzazioni nell’istanza di destinazione in **Ruoli e permessi**.
+
+Il campo **Squadra** della scheda del volontario delimita l’accesso ai recapiti. Le squadre temporanee per le attività descritte sotto sono previste per una versione successiva.
 
 ## Evoluzione prevista per sedi e identità associativa
 
